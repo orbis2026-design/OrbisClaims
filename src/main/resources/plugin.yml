@@ -1,5 +1,5 @@
-main: su.nightexpress.excellentclaims.ClaimPlugin
-name: ExcellentClaims
+main: su.nightexpress.orbisclaims.ClaimPlugin
+name: OrbisClaims
 description: Advanced 2 in 1 claims plugin.
 version: '${project.version}'
 author: NightExpress
